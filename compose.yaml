@@ -1,0 +1,24 @@
+# Everything runs through Docker Compose; no other setup is needed.
+#
+#   docker compose run --rm test
+#   docker compose run --rm solve --case 5x5-full --algorithm cp-sat --time-limit 30
+#   docker compose run --rm benchmark --case 3x3-full --time-limit 5
+x-app: &app
+  build: .
+  image: flowerplot
+  network_mode: none  # nothing here needs network access at run time
+
+services:
+  test:
+    <<: *app
+    command: sh -c "ruff check . && ruff format --check . && python -m pytest -q -r fE --color=no $${PYTEST_ARGS:-}"
+
+  solve:
+    <<: *app
+    entrypoint: ["flowerplot"]
+    command: ["--help"]
+
+  benchmark:
+    <<: *app
+    entrypoint: ["python", "-m", "benchmarks.compare"]
+    command: ["--time-limit", "5"]

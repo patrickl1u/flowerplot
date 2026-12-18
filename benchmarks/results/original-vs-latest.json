@@ -1,0 +1,862 @@
+{
+  "created_at": "2026-12-17T05:16:56.777337+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.41",
+  "ortools": "9.15.6755",
+  "budget": 30.0,
+  "repetitions": 1,
+  "revisions": {
+    "original": "vendored-original",
+    "latest": "working-tree"
+  },
+  "results": [
+    {
+      "case": "3x3-full",
+      "algorithm": "exhaustive",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "CAPPED",
+      "elapsed": 0.7539962590672076,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "exhaustive",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.501437290920876,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "ERROR",
+      "error": "IndexError: list index out of range",
+      "score": 1.6,
+      "elapsed": 0.01023787900339812
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.0036030039191246033,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 0.053513363003730774,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.008228257996961474,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 0.17509000189602375,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.01929209299851209,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "elapsed": 0.4138045129366219,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-full",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": 1.6,
+      "backend_status": "OPTIMAL",
+      "elapsed": 0.07169258198700845,
+      "score": 1.6
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "exhaustive",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "CAPPED",
+      "elapsed": 0.11006328102666885,
+      "score": 1.4
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "exhaustive",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.13439607399050146,
+      "score": 1.4
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "ERROR",
+      "error": "IndexError: list index out of range",
+      "score": 1.3,
+      "elapsed": 0.007495880941860378
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.002313257078640163,
+      "score": 1.3
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 0.027856467990204692,
+      "score": 1.4
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.005884421989321709,
+      "score": 1.4
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 0.1095144449500367,
+      "score": 1.4
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.013450651080347598,
+      "score": 1.4
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "elapsed": 0.15280007396358997,
+      "score": 1.4
+    },
+    {
+      "case": "3x3-partial",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": 1.4,
+      "backend_status": "OPTIMAL",
+      "elapsed": 0.06308059999719262,
+      "score": 1.4
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "ERROR",
+      "error": "IndexError: list index out of range",
+      "score": 2.5,
+      "elapsed": 0.0655333650065586
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.004157972056418657,
+      "score": 2.5
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 0.3350956810172647,
+      "score": 2.6
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.042512739077210426,
+      "score": 2.6
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 1.726478090044111,
+      "score": 2.8
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.13489957607816905,
+      "score": 2.8
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "elapsed": 2.476033348008059,
+      "score": 2.8
+    },
+    {
+      "case": "4x4-full",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": 2.6,
+      "backend_status": "OPTIMAL",
+      "elapsed": 0.478394083911553,
+      "score": 2.8
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "ERROR",
+      "error": "IndexError: list index out of range",
+      "score": 3.3,
+      "elapsed": 0.15383393003139645
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.005641230032779276,
+      "score": 3.3
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 0.7241324159549549,
+      "score": 3.6
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.07595085795037448,
+      "score": 3.6
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 4.124571715015918,
+      "score": 3.6
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.26980871707201004,
+      "score": 3.5
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "elapsed": 7.671219390002079,
+      "score": 3.6
+    },
+    {
+      "case": "4x5-full",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": 3.6,
+      "backend_status": "OPTIMAL",
+      "elapsed": 1.7953928130446002,
+      "score": 3.6
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "ERROR",
+      "error": "IndexError: list index out of range",
+      "score": 3.5,
+      "elapsed": 0.14505699707660824
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.005926268990151584,
+      "score": 3.5
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 0.7526392269646749,
+      "score": 3.5
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.07631244708318263,
+      "score": 3.5
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 4.108670885092579,
+      "score": 3.4
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.29913219599984586,
+      "score": 3.4
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "elapsed": 11.069845490972511,
+      "score": 3.6
+    },
+    {
+      "case": "5x4-full",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": 3.5,
+      "backend_status": "OPTIMAL",
+      "elapsed": 1.573528978973627,
+      "score": 3.6
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "ERROR",
+      "error": "IndexError: list index out of range",
+      "score": 5.1,
+      "elapsed": 0.36673729098401964
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.008909421972930431,
+      "score": 5.1
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 1.906728093046695,
+      "score": 5.1
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.16623027296736836,
+      "score": 5.1
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 10.246786635019816,
+      "score": 5.1
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.5726808150066063,
+      "score": 5.1
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "elapsed": 3.824056955985725,
+      "score": 5.1
+    },
+    {
+      "case": "5x5-full",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "OPTIMAL",
+      "seed_score": 5.1,
+      "backend_status": "OPTIMAL",
+      "elapsed": 1.6082721709972247,
+      "score": 5.1
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 3.1265435449313372,
+      "score": 8.2
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.029088785988278687,
+      "score": 8.2
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "ERROR",
+      "error": "IndexError: list index out of range",
+      "score": 8.2,
+      "elapsed": 0.7136532979784533
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 1.18136876297649,
+      "score": 8.7
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "score": 9.0,
+      "elapsed": 30.000291966018267
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 4.726084569934756,
+      "score": 9.0
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "elapsed": 30.0023705069907,
+      "score": 9.0
+    },
+    {
+      "case": "7x13-partial",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "seed_score": 8.5,
+      "backend_status": "FEASIBLE",
+      "elapsed": 30.00671735801734,
+      "score": 9.6
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 2.3483474790118635,
+      "score": 7.2
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.023873031022958457,
+      "score": 7.2
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 10.266456385958008,
+      "score": 7.6
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.8607736979611218,
+      "score": 7.6
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "score": 7.6,
+      "elapsed": 30.000344667001627
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 2.9695567570161074,
+      "score": 7.6
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "elapsed": 30.00357558298856,
+      "score": 7.8
+    },
+    {
+      "case": "8x8-partial",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "seed_score": 7.2,
+      "backend_status": "FEASIBLE",
+      "elapsed": 30.00437865499407,
+      "score": 8.1
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 10.841654355986975,
+      "score": 19.7
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.2186072770273313,
+      "score": 19.78
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "score": 19.78,
+      "elapsed": 30.000272907083854
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 21.80377096903976,
+      "score": 19.78
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "score": 19.5,
+      "elapsed": 30.000342286075465
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 30.00043840194121,
+      "score": 19.88
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "elapsed": 30.005733538069762,
+      "score": 18.2
+    },
+    {
+      "case": "10x10-full",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "seed_score": 18.3,
+      "backend_status": "FEASIBLE",
+      "elapsed": 30.009255446027964,
+      "score": 19.0
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "greedy",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "elapsed": 14.09947637701407,
+      "score": 16.8
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "greedy",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 0.21251893101725727,
+      "score": 18.1
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "multistart",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "score": 20.0,
+      "elapsed": 30.00029778003227
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "multistart",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "HEURISTIC",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 21.895344216027297,
+      "score": 21.2
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "lookahead",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "score": 18.3,
+      "elapsed": 30.000504301977344
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "lookahead",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "TIME_LIMIT",
+      "seed_score": null,
+      "backend_status": null,
+      "elapsed": 30.00067311397288,
+      "score": 20.9
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "cp-sat",
+      "implementation": "original",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "elapsed": 30.012938693980686,
+      "score": 20.0
+    },
+    {
+      "case": "10x14-partial",
+      "algorithm": "cp-sat",
+      "implementation": "latest",
+      "repetition": 1,
+      "status": "FEASIBLE",
+      "seed_score": 18.2,
+      "backend_status": "FEASIBLE",
+      "elapsed": 30.010229225968942,
+      "score": 19.1
+    }
+  ],
+  "working_tree_dirty": false
+}

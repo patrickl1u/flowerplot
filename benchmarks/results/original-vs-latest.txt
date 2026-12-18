@@ -1,0 +1,154 @@
+# Original vs latest, 30s budget per implementation and plot, 1 repetition
+# Run 2026-12-17T05:16:56.777337+00:00 | Python 3.12.16 | OR-Tools 9.15.6755 | Linux-6.8.0-151-generic-x86_64-with-glibc2.41
+# Command: docker compose run --rm benchmark --time-limit 30 --output benchmarks/results/original-vs-latest.json
+# Text below is rendered from the raw JSON in the console format of benchmarks.compare.
+
+
+3x3-full | 9 usable, 0 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+original       exhaustive    1.600000     0.753996 CAPPED    
+latest         exhaustive    1.600000     0.501437 OPTIMAL   
+original       greedy        1.600000     0.010238 ERROR     
+  IndexError: list index out of range
+latest         greedy        1.600000     0.003603 HEURISTIC 
+original       multistart    1.600000     0.053513 HEURISTIC 
+latest         multistart    1.600000     0.008228 HEURISTIC 
+original       lookahead     1.600000     0.175090 HEURISTIC 
+latest         lookahead     1.600000     0.019292 HEURISTIC 
+original       cp-sat        1.600000     0.413805 OPTIMAL   
+latest         cp-sat        1.600000     0.071693 OPTIMAL   
+  seed 1.600000; gain +0.000000; backend OPTIMAL
+
+3x3-partial | 8 usable, 1 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+original       exhaustive    1.400000     0.110063 CAPPED    
+latest         exhaustive    1.400000     0.134396 OPTIMAL   
+original       greedy        1.300000     0.007496 ERROR     
+  IndexError: list index out of range
+latest         greedy        1.300000     0.002313 HEURISTIC 
+original       multistart    1.400000     0.027856 HEURISTIC 
+latest         multistart    1.400000     0.005884 HEURISTIC 
+original       lookahead     1.400000     0.109514 HEURISTIC 
+latest         lookahead     1.400000     0.013451 HEURISTIC 
+original       cp-sat        1.400000     0.152800 OPTIMAL   
+latest         cp-sat        1.400000     0.063081 OPTIMAL   
+  seed 1.400000; gain +0.000000; backend OPTIMAL
+
+4x4-full | 16 usable, 0 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**16 layouts exceeds the nine-cell limit.
+original       greedy        2.500000     0.065533 ERROR     
+  IndexError: list index out of range
+latest         greedy        2.500000     0.004158 HEURISTIC 
+original       multistart    2.600000     0.335096 HEURISTIC 
+latest         multistart    2.600000     0.042513 HEURISTIC 
+original       lookahead     2.800000     1.726478 HEURISTIC 
+latest         lookahead     2.800000     0.134900 HEURISTIC 
+original       cp-sat        2.800000     2.476033 OPTIMAL   
+latest         cp-sat        2.800000     0.478394 OPTIMAL   
+  seed 2.600000; gain +0.200000; backend OPTIMAL
+
+4x5-full | 20 usable, 0 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**20 layouts exceeds the nine-cell limit.
+original       greedy        3.300000     0.153834 ERROR     
+  IndexError: list index out of range
+latest         greedy        3.300000     0.005641 HEURISTIC 
+original       multistart    3.600000     0.724132 HEURISTIC 
+latest         multistart    3.600000     0.075951 HEURISTIC 
+original       lookahead     3.600000     4.124572 HEURISTIC 
+latest         lookahead     3.500000     0.269809 HEURISTIC 
+original       cp-sat        3.600000     7.671219 OPTIMAL   
+latest         cp-sat        3.600000     1.795393 OPTIMAL   
+  seed 3.600000; gain +0.000000; backend OPTIMAL
+
+5x4-full | 20 usable, 0 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**20 layouts exceeds the nine-cell limit.
+original       greedy        3.500000     0.145057 ERROR     
+  IndexError: list index out of range
+latest         greedy        3.500000     0.005926 HEURISTIC 
+original       multistart    3.500000     0.752639 HEURISTIC 
+latest         multistart    3.500000     0.076312 HEURISTIC 
+original       lookahead     3.400000     4.108671 HEURISTIC 
+latest         lookahead     3.400000     0.299132 HEURISTIC 
+original       cp-sat        3.600000    11.069845 OPTIMAL   
+latest         cp-sat        3.600000     1.573529 OPTIMAL   
+  seed 3.500000; gain +0.100000; backend OPTIMAL
+
+5x5-full | 25 usable, 0 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**25 layouts exceeds the nine-cell limit.
+original       greedy        5.100000     0.366737 ERROR     
+  IndexError: list index out of range
+latest         greedy        5.100000     0.008909 HEURISTIC 
+original       multistart    5.100000     1.906728 HEURISTIC 
+latest         multistart    5.100000     0.166230 HEURISTIC 
+original       lookahead     5.100000    10.246787 HEURISTIC 
+latest         lookahead     5.100000     0.572681 HEURISTIC 
+original       cp-sat        5.100000     3.824057 OPTIMAL   
+latest         cp-sat        5.100000     1.608272 OPTIMAL   
+  seed 5.100000; gain +0.000000; backend OPTIMAL
+
+7x13-partial | 45 usable, 46 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**45 layouts exceeds the nine-cell limit.
+original       greedy        8.200000     3.126544 HEURISTIC 
+latest         greedy        8.200000     0.029089 HEURISTIC 
+original       multistart    8.200000     0.713653 ERROR     
+  IndexError: list index out of range
+latest         multistart    8.700000     1.181369 HEURISTIC 
+original       lookahead     9.000000    30.000292 TIME_LIMIT
+latest         lookahead     9.000000     4.726085 HEURISTIC 
+original       cp-sat        9.000000    30.002371 FEASIBLE  
+latest         cp-sat        9.600000    30.006717 FEASIBLE  
+  seed 8.500000; gain +1.100000; backend FEASIBLE
+
+8x8-partial | 40 usable, 24 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**40 layouts exceeds the nine-cell limit.
+original       greedy        7.200000     2.348347 HEURISTIC 
+latest         greedy        7.200000     0.023873 HEURISTIC 
+original       multistart    7.600000    10.266456 HEURISTIC 
+latest         multistart    7.600000     0.860774 HEURISTIC 
+original       lookahead     7.600000    30.000345 TIME_LIMIT
+latest         lookahead     7.600000     2.969557 HEURISTIC 
+original       cp-sat        7.800000    30.003576 FEASIBLE  
+latest         cp-sat        8.100000    30.004379 FEASIBLE  
+  seed 7.200000; gain +0.900000; backend FEASIBLE
+
+10x10-full | 100 usable, 0 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**100 layouts exceeds the nine-cell limit.
+original       greedy       19.700000    10.841654 HEURISTIC 
+latest         greedy       19.780000     0.218607 HEURISTIC 
+original       multistart   19.780000    30.000273 TIME_LIMIT
+latest         multistart   19.780000    21.803771 HEURISTIC 
+original       lookahead    19.500000    30.000342 TIME_LIMIT
+latest         lookahead    19.880000    30.000438 TIME_LIMIT
+original       cp-sat       18.200000    30.005734 FEASIBLE  
+latest         cp-sat       19.000000    30.009255 FEASIBLE  
+  seed 18.300000; gain +0.700000; backend FEASIBLE
+
+10x14-partial | 100 usable, 40 blocked | 30.000s budget
+Implementation Algorithm        Score  Runtime (s) Status    
+---------------------------------------------------------------
+  Skipped exhaustive: 3**100 layouts exceeds the nine-cell limit.
+original       greedy       16.800000    14.099476 HEURISTIC 
+latest         greedy       18.100000     0.212519 HEURISTIC 
+original       multistart   20.000000    30.000298 TIME_LIMIT
+latest         multistart   21.200000    21.895344 HEURISTIC 
+original       lookahead    18.300000    30.000504 TIME_LIMIT
+latest         lookahead    20.900000    30.000673 TIME_LIMIT
+original       cp-sat       20.000000    30.012939 FEASIBLE  
+latest         cp-sat       19.100000    30.010229 FEASIBLE  
+  seed 18.200000; gain +0.900000; backend FEASIBLE
